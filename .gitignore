@@ -1,0 +1,35 @@
+# --- Build Artifacts ---
+build/
+bin/
+install/
+obj/
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+
+# --- Dependencies ---
+# Don't upload the whole third_party repo, just keep the folder structure
+third_party/*
+!third_party/.gitkeep
+
+# --- Models (Very Important) ---
+# Never upload models to GitHub. Users should use 'vcore pull'
+models/
+
+# --- Temporary & Developer Junk ---
+.DS_Store
+test_py
+test_py.c
+test_ort
+test_ort.cpp
+test_dlopen
+test_dlopen.cpp
+rebuild_all_sh
+plans/
+docs/scratchpad/
+
+# --- IDEs ---
+.vscode/
+.idea/
